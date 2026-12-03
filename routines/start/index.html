@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Ad landing page: its App Store links carry ct=meta-routines, so keep it out of search to keep that count clean. -->
+<meta name="robots" content="noindex">
+<title>Dayglass Routines: visual routines for kids on iPad and iPhone</title>
+<meta name="description" content="Picture routines for mornings, homework and bedtime. One step at a time, a calm timer and a star at the end. Free for up to 3 routines.">
+<link rel="icon" href="img/icon.png">
+<style>
+:root { --bg:#fff8f2; --panel:#ffffffcc; --line:#e9d9cc; --text:#2a1d17; --muted:#6e5f56; --accent:#c2551f; --soft:#fde9da; --lav:#efe9fb; color-scheme:light; }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; color:var(--text); font:17px/1.55 ui-rounded, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background:radial-gradient(80% 560px at 90% 0%, #fdd9bd 0%, transparent 70%) no-repeat, radial-gradient(70% 520px at 0% 40%, #ece4fa 0%, transparent 70%) no-repeat, var(--bg); }
+.wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+a { color:inherit; }
+.brand { display:flex; align-items:center; gap:12px; padding:20px 0 0; font-weight:800; font-size:18px; line-height:1.2; }
+.brand img { width:46px; height:46px; border-radius:11px; box-shadow:0 6px 18px #c2551f33; }
+.brand small { display:block; color:var(--accent); font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+.hero { display:grid; gap:32px; padding:32px 0 48px; }
+h1 { font-size:clamp(36px, 8.4vw, 58px); line-height:1.06; letter-spacing:-.02em; margin:0 0 16px; text-wrap:balance; }
+h2 { font-size:clamp(26px, 5vw, 36px); line-height:1.15; letter-spacing:-.015em; margin:0 0 12px; text-wrap:balance; }
+p { margin:0 0 16px; }
+.lead { font-size:19px; color:var(--muted); max-width:34em; }
+.btn { display:inline-block; background:var(--accent); color:#fff; font-weight:800; font-size:18px; text-decoration:none; padding:16px 26px; border-radius:999px; text-align:center; box-shadow:0 10px 24px #c2551f40; }
+.price .btn { padding-inline:20px; white-space:nowrap; }
+.btn:focus-visible, a:focus-visible { outline:3px solid var(--text); outline-offset:3px; }
+.note { color:var(--muted); font-size:15px; margin:12px 0 0; }
+.shot { display:block; width:100%; height:auto; border-radius:24px; border:1px solid #fff; box-shadow:0 24px 60px #7a4a2a2e; background:var(--soft); }
+.row { display:grid; gap:24px; padding:44px 0; border-top:1px solid var(--line); align-items:center; }
+.row p { color:var(--muted); }
+.tag { display:inline-block; background:var(--soft); color:var(--accent); font-weight:800; font-size:13px; letter-spacing:.06em; text-transform:uppercase; padding:5px 12px; border-radius:999px; margin-bottom:12px; }
+.list { border-top:1px solid var(--line); padding:44px 0; }
+.list h3 { font-size:15px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:24px 0 4px; }
+.list ul { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:1fr 1fr; gap:0 24px; }
+.list li { padding:11px 0; border-bottom:1px solid var(--line); }
+.price { background:var(--panel); border:1px solid #fff; border-radius:28px; padding:32px 24px; margin:20px 0 44px; box-shadow:0 20px 50px #7a4a2a1f; }
+.price ul { padding-left:20px; margin:0 0 24px; color:var(--muted); }
+footer { border-top:1px solid var(--line); padding:24px 0 120px; color:var(--muted); font-size:14px; }
+footer a { margin-right:16px; display:inline-block; padding:6px 0; }
+.bar { position:fixed; inset:auto 0 0; padding:12px 20px calc(12px + env(safe-area-inset-bottom)); background:#fff8f2f2; border-top:1px solid var(--line); }
+.bar .btn { display:block; padding:14px; }
+@media (min-width:800px) {
+  .hero, .row { grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
+  .row.flip > div { order:2; }
+  .list ul { grid-template-columns:repeat(3,1fr); }
+  .price { padding:44px; }
+  .bar { display:none; }
+  footer { padding-bottom:40px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="brand"><img src="img/icon.png" width="46" height="46" alt=""><span><small>Dayglass</small>Routines &amp; Chores</span></header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Visual routines for little ones, one step at a time</h1>
+        <p class="lead">Pick a ready-made routine or make your own, then hand over the iPad. Kids see one big picture, a calm timer and one “I did it!” button, with a big star when they finish.</p>
+        <a class="btn" href="https://apps.apple.com/app/apple-store/id6828387689?pt=129624763&amp;ct=meta-routines&amp;mt=8">Download on the App Store</a>
+        <p class="note">Free for up to 3 routines. For iPad and iPhone.</p>
+      </div>
+      <img class="shot" src="img/player.jpg" width="1100" height="938" alt="Kid Mode on iPad showing one step, Brush teeth, with a picture, a visual timer and an I did it button">
+    </section>
+
+    <section class="row flip">
+      <div>
+        <span class="tag">Gentle pace</span>
+        <h2>Calm, never a race</h2>
+        <p>Each step has a big picture, a big name and a visual timer, with helper hints like “Top, bottom, and the back ones too.” Steps move on with a gentle slide.</p>
+        <p>The timer never turns red and there’s no buzzer. When time runs out it just says “Keep going — no rush.” Important steps can ask “Did you really?”, so medicine, the stove and the front door don’t get skipped by accident.</p>
+      </div>
+      <img class="shot" loading="lazy" src="img/confirm.jpg" width="1100" height="909" alt="A Did you really? card asking to confirm Take your meds">
+    </section>
+
+    <section class="row">
+      <div>
+        <span class="tag">Whole family</span>
+        <h2>Everyone’s day, at a glance</h2>
+        <p>Make routines for each kid and for grown-ups too. Today shows every routine, with start times worked out from your “done by” time.</p>
+        <p>Share a routine between siblings and each one goes at their own pace. A week of stars and a streak give everyone something to celebrate.</p>
+      </div>
+      <img class="shot" loading="lazy" src="img/today.jpg" width="1100" height="997" alt="The Today screen on iPad with routines for Mia, Leo and a grown-up, and a week of stars">
+    </section>
+
+    <section class="row flip">
+      <div>
+        <span class="tag">Grown-ups in charge</span>
+        <h2>Kids can’t skip ahead</h2>
+        <p>Kids can’t leave a routine on their own. The grown-up menu (pause, skip, go back or end) opens with Face ID or your passcode.</p>
+      </div>
+      <img class="shot" loading="lazy" src="img/grownups.jpg" width="1100" height="997" alt="The grown-up menu with Pause, Skip this step, Go back a step and End routine">
+    </section>
+
+    <section class="row">
+      <div>
+        <span class="tag">Make it yours</span>
+        <h2>Their steps, their pictures</h2>
+        <p>Change every step’s name, picture, timer and hint. Use your own photos, like their real toothbrush or their own school bag. Pick the days, a “done by” time and a colour.</p>
+      </div>
+      <img class="shot" loading="lazy" src="img/editor.jpg" width="1100" height="1202" alt="The routine editor on iPad with a list of steps and a grid of pictures to choose from">
+    </section>
+
+    <section class="list">
+      <h2>20 ready-made routines</h2>
+      <h3>For kids</h3>
+      <ul>
+        <li>School morning</li><li>Weekend morning</li><li>Little ones’ morning</li><li>After school</li><li>Homework time</li><li>Chores</li><li>Sports day</li><li>Music practice</li><li>Calm down</li><li>Bedtime</li>
+      </ul>
+      <h3>For grown-ups</h3>
+      <ul>
+        <li>Out the door</li><li>School run</li><li>My morning</li><li>Daily meds</li><li>Workout</li><li>Start the workday</li><li>Pet care</li><li>15-minute house reset</li><li>Sunday reset</li><li>Wind down</li>
+      </ul>
+    </section>
+
+    <section class="price">
+      <h2>Pay once, keep it</h2>
+      <p>Every feature is included for up to 3 routines, with as many kids and grown-ups as you like. Dayglass Routines Pro is a one-time purchase for unlimited routines.</p>
+      <ul>
+        <li>No subscription</li>
+        <li>Pro works with Family Sharing</li>
+        <li>No account, no ads and no tracking</li>
+        <li>Everything stays on your device</li>
+      </ul>
+      <a class="btn" href="https://apps.apple.com/app/apple-store/id6828387689?pt=129624763&amp;ct=meta-routines&amp;mt=8">Download on the App Store</a>
+      <p class="note">Requires iOS 17 or later.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="../privacy/">Privacy Policy</a><a href="../support/">Support</a></p>
+    <p>Screens show a sample family. App Store, iPad, iPhone and Face ID are trademarks of Apple Inc.</p>
+  </footer>
+</div>
+<div class="bar"><a class="btn" href="https://apps.apple.com/app/apple-store/id6828387689?pt=129624763&amp;ct=meta-routines&amp;mt=8">Download on the App Store</a></div>
+</body>
+</html>
