@@ -45,5 +45,26 @@ Never just delete an old URL: App Store Connect, ads and old app versions may po
 - No analytics, tracking pixels, external scripts, fonts or cookies.
 - App Store links: `https://apps.apple.com/app/apple-store/id<ID>?pt=129624763&ct=<campaign>&mt=8`.
 - Hive Journal is a separate brand. Keep it off this site.
-- Do not put a home address or personal email here. Support email: dailyglassapp@gmail.com (switch to hello@dayglassapps.com once forwarding is tested).
+- Do not put a home address or personal email here. Support email: hello@dayglassapps.com (switch to hello@dayglassapps.com once forwarding is tested).
 - `CNAME` is managed by GitHub (Settings → Pages → Custom domain). Don't edit it by hand.
+
+## Search (SEO) and link previews
+
+`tools/seo.py` adds to every page: a canonical link to dayglassapps.com, Open Graph / X link-preview tags,
+Apple's Smart App Banner (Safari shows "Open / Get" for the app), and schema.org structured data
+(SoftwareApplication on app pages, CollectionPage on /templates/, breadcrumbs on each template).
+It also writes `sitemap.xml` and `robots.txt`. It skips the old-path redirect stubs and marks 404.html noindex.
+
+Run it after any page change — it is safe to run again:
+
+    python3 tools/seo.py
+
+## Form templates
+
+The 16 template pages are generated from `tools/templates.py` (copied by hand from the Sign app's
+`BuiltInTemplates.swift`). To add or change one, edit `tools/templates.py`, then:
+
+    python3 tools/build_templates.py
+    python3 tools/seo.py
+
+After publishing, submit https://dayglassapps.com/sitemap.xml in Google Search Console and Bing Webmaster Tools.
