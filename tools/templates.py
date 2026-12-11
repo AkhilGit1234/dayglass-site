@@ -102,8 +102,8 @@ TEMPLATES = [
      SIGNATURE]),
 
  dict(id="salon", title="Salon & Spa Service Consent",
-   seo="Salon & Spa Consent Form Template (Free, Printable)",
-   meta="A free, printable salon and spa service consent form template for colour, chemical treatments, waxing and facials. Edit for your salon, or sign it on iPad with Dayglass Sign.",
+   seo="Salon Waiver & Client Release Form Template (Free, Printable)",
+   meta="A free, printable salon waiver and client release form for hair colour, chemical treatments, waxing and facials, with health questions and signature. Edit for your salon or spa, or sign it on iPad with Dayglass Sign.",
    cat="Salons & spas", age=None,
    sections=[
      client(False),
