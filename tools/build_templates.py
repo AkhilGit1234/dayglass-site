@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """Render the Sign consent-form template pages into the dayglass-web site."""
 import html, importlib.util, re, sys
+from urllib.parse import quote
 from pathlib import Path
 
 spec = importlib.util.spec_from_file_location("t", str(Path(__file__).parent / "templates.py"))
@@ -76,6 +77,19 @@ def cta_mini():
     return f"""<section class="cta-mini glass no-print">
   <p>Want to change the questions or add your logo? Customise this template in Dayglass Sign.</p>
   {store_btn()}
+</section>"""
+
+WAITLIST_EMAIL = "dailyglassapp@gmail.com"
+
+def waitlist(t):
+    """Interest check for a web version: a plain email link, so the site still collects nothing."""
+    subject = f'Web signing waitlist: {t["title"]}'
+    body = ("Hi Dayglass,\n\nPlease let me know when clients can fill in and sign forms online.\n\n"
+            "Business type:\nRoughly how many forms a month:\n")
+    href = f"mailto:{WAITLIST_EMAIL}?subject={quote(subject)}&body={quote(body)}"
+    return f"""<section class="cta-mini waitlist glass no-print">
+  <p>Want clients to sign this online, without an iPad? We’re looking at a web version of Dayglass Sign. Email us to hear first.</p>
+  <a class="btn" href="{e(href)}">Join the waitlist</a>
 </section>"""
 
 # ---- field rendering (a blank, printable form) ----
@@ -167,6 +181,7 @@ def template_page(t):
   </article>
 
   {guide(t)}
+  {waitlist(t)}
   {cta_mini()}
   {cta(t.get("in_app", True))}
 </main>
