@@ -61,10 +61,15 @@ Run it after any page change — it is safe to run again:
 
 ## Form templates
 
-The 16 template pages are generated from `tools/templates.py` (copied by hand from the Sign app's
-`BuiltInTemplates.swift`). To add or change one, edit `tools/templates.py`, then:
+The 17 template pages are generated from `tools/templates.py`. Sixteen are copied by hand from the Sign
+app's `BuiltInTemplates.swift`; the Release of Liability Waiver (`in_app=False`) is web-only. To add or
+change one, edit `tools/templates.py`, then:
 
     python3 tools/build_templates.py
     python3 tools/seo.py
+    python3 tools/build_pdfs.py
+
+`build_pdfs.py` makes each page's "Download PDF" file with Google Chrome's print layout (needs Chrome in
+/Applications). If you change a template's wording, re-run it so the PDF matches the page.
 
 After publishing, submit https://dayglassapps.com/sitemap.xml in Google Search Console and Bing Webmaster Tools.

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#eef3fa">
+<link rel="icon" href="../../assets/icons/sign.png">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../fill/fill.css">
+<title>Client answers – Dayglass Sign</title>
+<!-- seo -->
+<link rel="canonical" href="https://dayglassapps.com/sign/answers/">
+<meta name="apple-itunes-app" content="app-id=6826539257">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dayglass">
+<meta property="og:title" content="Client answers – Dayglass Sign">
+<meta property="og:description" content="">
+<meta property="og:url" content="https://dayglassapps.com/sign/answers/">
+<meta property="og:image" content="https://dayglassapps.com/assets/img/og-sign.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /seo -->
+</head>
+<body class="app-sign">
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="wrap narrow">
+<main class="card glass fill">
+  <h1>Client answers</h1>
+  <p>This link holds a client’s answers for <b>Dayglass Sign</b>. Open it on the studio’s iPad or iPhone that has Sign installed. The client then reads the consent and signs there.</p>
+  <p><a class="btn primary" id="open" href="dayglasssign://answers">Open in Dayglass Sign</a></p>
+  <p class="muted">Nothing here is stored on this website: the answers are inside the link itself.</p>
+  <p class="muted">Don’t have Sign? <a href="../">Get Dayglass Sign</a>.</p>
+</main>
+</div>
+<script>
+  // Hand the answers (the part after "#", never sent to any server) straight to the app.
+  var a = document.getElementById("open");
+  if (location.hash.length > 1) a.href = "dayglasssign://answers" + location.hash;
+  else { a.removeAttribute("href"); a.textContent = "This link is incomplete"; }
+</script>
+</body>
+</html>

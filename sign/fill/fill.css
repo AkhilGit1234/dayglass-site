@@ -1,0 +1,29 @@
+.fill { padding: clamp(20px, 5vw, 36px); margin-top: 24px; }
+.fill h1 { margin: 0 0 4px; font-size: clamp(24px, 6vw, 32px); }
+.fill .studio { text-transform: uppercase; letter-spacing: .06em; font-size: 13px; color: var(--muted); margin: 0 0 4px; }
+.fill .muted, .privacy-note { color: var(--muted); font-size: 14px; }
+.privacy-note { text-align: center; margin: 16px auto 40px; max-width: 520px; }
+.fill section { margin-top: 28px; }
+.fill h2 { font-size: 19px; margin: 0 0 6px; }
+.fill .body { white-space: pre-wrap; color: var(--muted); font-size: 15px; margin: 0 0 12px; }
+.fill label.field { display: block; margin: 14px 0; font-weight: 600; font-size: 15px; }
+.fill label.field small { display: block; font-weight: 400; color: var(--soft); }
+.fill input[type=text], .fill input[type=email], .fill input[type=tel], .fill input[type=date], .fill textarea {
+  display: block; width: 100%; box-sizing: border-box; margin-top: 6px; padding: 12px 14px; font: inherit; font-weight: 400;
+  border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.85); color: var(--text);
+}
+.fill textarea { min-height: 80px; resize: vertical; }
+.fill fieldset { border: 0; padding: 0; margin: 16px 0; }
+.fill legend { font-weight: 600; font-size: 15px; padding: 0; margin-bottom: 8px; }
+.fill .choices { display: flex; gap: 10px; }
+.fill .choices label { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.7); font-weight: 600; cursor: pointer; }
+.fill .choices input { accent-color: var(--tint); }
+.fill .error { color: #b3261e; font-size: 14px; font-weight: 600; margin-top: 4px; }
+.fill .invalid input, .fill .invalid textarea, .fill .invalid .choices label { border-color: #b3261e; }
+.fill .btn.primary { display: inline-block; border: 0; cursor: pointer; font: inherit; font-weight: 700; padding: 14px 22px; border-radius: 999px; background: var(--tint); color: #fff; text-decoration: none; }
+.fill .btn.secondary { display: inline-block; border: 1px solid var(--line); cursor: pointer; font: inherit; font-weight: 600; padding: 12px 20px; border-radius: 999px; background: rgba(255,255,255,.8); color: var(--text); }
+.fill .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; align-items: center; }
+.fill .qr { background: #fff; border-radius: 18px; padding: 12px; max-width: 360px; margin: 18px auto; }
+.fill .qr svg { display: block; width: 100%; height: auto; }
+.fill .center { text-align: center; }
+.fill [hidden], [hidden] { display: none !important; }
