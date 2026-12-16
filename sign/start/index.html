@@ -9,36 +9,51 @@
 <meta name="description" content="Ready-made waiver and consent forms your clients sign on your iPad or iPhone. Every signed form is saved as a PDF. First 5 forms free.">
 <link rel="icon" href="img/icon.png">
 <style>
-:root { --bg:#14110e; --panel:#1e1915; --line:#ffffff1f; --text:#f6f1ea; --muted:#bdb2a5; --gold:#e8c490; --ink:#1c1510; color-scheme:dark; }
+:root { --text:#1d1d1f; --muted:#5f6470; --tint:#0e8fd6; --line:rgba(18,21,33,.08);
+  --shadow:0 24px 60px -18px rgba(30,60,110,.24), 0 2px 6px rgba(30,60,110,.05); color-scheme:light; }
 * { box-sizing:border-box; }
 html { -webkit-text-size-adjust:100%; }
-body { margin:0; background:radial-gradient(90% 520px at 85% 0%, #4a351f 0%, transparent 70%) no-repeat, var(--bg); color:var(--text);
-  font:17px/1.55 ui-rounded, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+body { margin:0; color:var(--text); min-height:100vh; overflow-x:hidden;
+  background:
+    radial-gradient(60vmax 60vmax at -10% -10%, #a9c8f7aa, transparent 60%),
+    radial-gradient(50vmax 50vmax at 110% 10%, #cbc3f4aa, transparent 60%),
+    radial-gradient(45vmax 45vmax at 40% 105%, #a5f3fc88, transparent 60%),
+    linear-gradient(180deg, #f6f8fe 0%, #edf1fb 50%, #e7edf9 100%) fixed;
+  font:17px/1.55 ui-rounded, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; -webkit-font-smoothing:antialiased; }
 .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
-a { color:inherit; }
+a { color:var(--tint); }
+.glass { border-radius:28px; background:linear-gradient(140deg, rgba(255,255,255,.78), rgba(255,255,255,.46));
+  -webkit-backdrop-filter:blur(26px) saturate(180%); backdrop-filter:blur(26px) saturate(180%);
+  border:1px solid rgba(255,255,255,.7); box-shadow:inset 0 1px 0 rgba(255,255,255,.9), var(--shadow); }
 .brand { display:flex; align-items:center; gap:12px; padding:20px 0 0; font-weight:700; font-size:18px; line-height:1.2; }
-.brand img { width:46px; height:46px; border-radius:11px; }
-.brand small { display:block; color:var(--gold); font-size:13px; font-weight:600; }
+.brand img { width:46px; height:46px; border-radius:11px; box-shadow:0 6px 16px -6px rgba(30,60,110,.35); }
+.brand small { display:block; color:var(--tint); font-size:13px; font-weight:600; }
 .hero { display:grid; gap:32px; padding:32px 0 48px; }
-h1 { font-size:clamp(36px, 8.4vw, 58px); line-height:1.06; letter-spacing:-.02em; margin:0 0 16px; text-wrap:balance; }
+.kicker { font-size:14px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--tint); margin:0 0 10px; }
+h1 { font-size:clamp(36px, 8.4vw, 58px); line-height:1.06; letter-spacing:-.025em; margin:0 0 16px; text-wrap:balance; }
 h2 { font-size:clamp(26px, 5vw, 36px); line-height:1.15; letter-spacing:-.015em; margin:0 0 12px; text-wrap:balance; }
+.new { display:inline-block; vertical-align:middle; margin-left:8px; font-size:12px; font-weight:700; letter-spacing:.04em; text-transform:uppercase;
+  color:#fff; background:var(--tint); padding:3px 9px; border-radius:999px; position:relative; top:-3px; }
 p { margin:0 0 16px; }
 .lead { font-size:19px; color:var(--muted); max-width:34em; }
-.btn { display:inline-block; background:var(--gold); color:var(--ink); font-weight:700; font-size:18px; text-decoration:none; padding:16px 26px; border-radius:999px; text-align:center; }
+.btn { display:inline-block; color:#fff; background:linear-gradient(180deg, #23283a, #0d0f18); font-weight:650; font-size:18px; text-decoration:none;
+  padding:16px 26px; border-radius:999px; text-align:center; box-shadow:inset 0 1px 0 rgba(255,255,255,.18), 0 12px 26px -10px rgba(13,15,24,.55); }
 .price .btn { padding-inline:20px; white-space:nowrap; }
-.btn:focus-visible, a:focus-visible { outline:3px solid #fff; outline-offset:3px; }
+.btn:focus-visible, a:focus-visible { outline:3px solid var(--tint); outline-offset:3px; }
 .note { color:var(--muted); font-size:15px; margin:12px 0 0; }
-.shot { display:block; width:100%; height:auto; border-radius:22px; border:1px solid var(--line); box-shadow:0 24px 60px #0009; background:#eee; }
+.frame { padding:7px; border-radius:30px; }
+.shot { display:block; width:100%; height:auto; border-radius:23px; background:#f2f4f8; }
 .row { display:grid; gap:24px; padding:44px 0; border-top:1px solid var(--line); align-items:center; }
 .row p { color:var(--muted); }
 .forms { border-top:1px solid var(--line); padding:44px 0; }
 .forms ul { list-style:none; padding:0; margin:20px 0 0; display:grid; grid-template-columns:1fr 1fr; gap:0 24px; }
 .forms li { padding:11px 0; border-bottom:1px solid var(--line); }
-.price { background:var(--panel); border:1px solid var(--line); border-radius:24px; padding:32px 24px; margin:20px 0 44px; }
+.price { padding:32px 24px; margin:20px 0 44px; }
 .price ul { padding-left:20px; margin:0 0 24px; color:var(--muted); }
 footer { border-top:1px solid var(--line); padding:24px 0 120px; color:var(--muted); font-size:14px; }
 footer a { margin-right:16px; display:inline-block; padding:6px 0; }
-.bar { position:fixed; inset:auto 0 0; padding:12px 20px calc(12px + env(safe-area-inset-bottom)); background:var(--bg); border-top:1px solid var(--line); }
+.bar { position:fixed; inset:auto 0 0; padding:12px 20px calc(12px + env(safe-area-inset-bottom));
+  background:rgba(246,248,254,.82); -webkit-backdrop-filter:blur(20px) saturate(180%); backdrop-filter:blur(20px) saturate(180%); border-top:1px solid rgba(255,255,255,.8); }
 .bar .btn { display:block; padding:14px; }
 @media (min-width:800px) {
   .hero, .row { grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
@@ -70,30 +85,49 @@ footer a { margin-right:16px; display:inline-block; padding:6px 0; }
   <main>
     <section class="hero">
       <div>
+        <p class="kicker">Consent &amp; waiver forms</p>
         <h1>Waivers &amp; consent forms, made effortless</h1>
-        <p class="lead">Pick a ready-made template or customise your own, then hand clients your iPad. Every signed form is saved as a PDF automatically.</p>
+        <p class="lead">Pick one of 16 ready-made templates and make the wording yours. Hand clients your iPad, or send the form ahead to their phone. Every signed form is saved as a PDF automatically.</p>
         <a class="btn" href="https://apps.apple.com/app/apple-store/id6826539257?pt=129624763&amp;ct=meta-sign&amp;mt=8">Download on the App Store</a>
         <p class="note">Your first 5 signed forms are free. For iPad and iPhone.</p>
       </div>
-      <img class="shot" src="img/signature.jpg" width="920" height="1190" alt="A client signing a tattoo consent form on an iPad">
+      <figure class="frame glass" style="margin:0"><img class="shot" src="img/signature.jpg" width="920" height="1227" alt="A client signing a tattoo consent form on an iPad"></figure>
     </section>
 
     <section class="row flip">
       <div>
-        <h2>Missing answers stand out</h2>
-        <p>Required fields are highlighted, and a button takes the client to the next one. Health questions, initials, checkboxes and a photo of ID are all in one form.</p>
-        <p>Kiosk mode keeps clients inside the form. Leaving needs Face ID or your passcode.</p>
+        <h2>Send it ahead to their phone <span class="new">New</span></h2>
+        <p>Share a link, or let them scan a code. Clients fill in their details and health questions on their own phone before they arrive.</p>
+        <p>Their answers travel only inside the link and the code they show you, never through our servers.</p>
       </div>
-      <img class="shot" loading="lazy" src="img/required.jpg" width="920" height="1190" alt="A form highlighting required fields that still need an answer">
+      <figure class="frame glass" style="margin:0"><img class="shot" loading="lazy" src="img/send-ahead.jpg" width="920" height="1227" alt="The Send ahead code and link for a tattoo consent form"></figure>
     </section>
 
     <section class="row">
       <div>
+        <h2>Scan it. It’s all filled in.</h2>
+        <p>Scan the client’s code and the form opens with their answers. They check them, read the consent and sign on your iPad. Missing answers stand out, with a button to the next one.</p>
+        <p>Kiosk mode keeps clients inside the form. Leaving needs Face ID or your passcode.</p>
+      </div>
+      <figure class="frame glass" style="margin:0"><img class="shot" loading="lazy" src="img/required.jpg" width="920" height="1227" alt="A consent form opened with the client’s details already filled in"></figure>
+    </section>
+
+    <section class="row flip">
+      <div>
         <h2>A PDF with the full record</h2>
-        <p>Each PDF shows who signed, when, on which device and the exact wording they agreed to. Share it, email it or print it.</p>
+        <p>Each PDF shows who signed, when, on which device and the exact wording they agreed to. Countersign after the session and add ink, needle and jewellery batch numbers. Share it, email it or print it.</p>
         <p>Forms are saved to the client’s history, so returning clients start with their details filled in.</p>
       </div>
-      <img class="shot" loading="lazy" src="img/waivers.jpg" width="920" height="1158" alt="A list of signed waivers beside a signed PDF, using sample clients">
+      <figure class="frame glass" style="margin:0"><img class="shot" loading="lazy" src="img/waivers.jpg" width="920" height="1227" alt="A list of signed waivers beside a countersigned PDF with batch numbers, using sample clients"></figure>
+    </section>
+
+    <section class="row">
+      <div>
+        <h2>Studio records, inspection-ready <span class="new">New</span></h2>
+        <p>Log steriliser cycles, cleaning and incidents next to your signed forms. When an inspector visits, share every record for any dates as one Inspection PDF.</p>
+        <p>Studio records are part of Dayglass Sign Pro.</p>
+      </div>
+      <figure class="frame glass" style="margin:0"><img class="shot" loading="lazy" src="img/records.jpg" width="920" height="1227" alt="Studio records with the Inspection PDF open, using sample records"></figure>
     </section>
 
     <section class="forms">
@@ -103,13 +137,14 @@ footer a { margin-right:16px; display:inline-block; padding:6px 0; }
       </ul>
     </section>
 
-    <section class="price">
+    <section class="price glass">
       <h2>Try it free</h2>
-      <p>Every form feature is included for your first 5 signed forms. After that, Dayglass Sign Pro unlocks unlimited forms.</p>
+      <p>Every form feature is included for your first 5 signed forms, send ahead and batch numbers too. After that, Dayglass Sign Pro unlocks unlimited forms, studio records and PDFs without the small “Made with Dayglass Sign” line.</p>
       <ul>
         <li>No per-form fees</li>
         <li>No account, and it works offline</li>
         <li>Syncs through your own private iCloud</li>
+        <li>Export every PDF and spreadsheet, any time</li>
         <li>The app has no ads, analytics or tracking</li>
       </ul>
       <a class="btn" href="https://apps.apple.com/app/apple-store/id6826539257?pt=129624763&amp;ct=meta-sign&amp;mt=8">Download on the App Store</a>
