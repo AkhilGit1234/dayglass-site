@@ -99,6 +99,8 @@
 .studio-out { font-weight: 700; font-size: 17px; letter-spacing: -.01em; }
 .cta-mini { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 22px; padding: 18px 24px; margin-bottom: 20px; }
 .cta-mini p { margin: 0; font-weight: 600; max-width: 560px; }
+.cta-mini p.alt-platform { flex-basis: 100%; max-width: none; font-weight: 400; font-size: 13px; opacity: .75; }
+.cta-mini p.alt-platform a { color: inherit; text-decoration: underline; }
 .print-foot { display: none; }
 @media (max-width: 640px) { .cta-mini { justify-content: flex-start; } }
 

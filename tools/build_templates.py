@@ -73,11 +73,19 @@ def cta(in_app=True):
   <div class="cta-act">{store_btn()}<a class="more" href="../">See the app</a></div>
 </section>"""
 
-def cta_mini():
+def cta_mini(t):
     return f"""<section class="cta-mini glass no-print">
   <p>Want to change the questions or add your logo? Customise this template in Dayglass Sign.</p>
   {store_btn()}
+  {android_line(t)}
 </section>"""
+
+def android_line(t):
+    """Small Android/Windows interest check under the Sign box: an email link with a fixed
+    subject, so sign-ups can be counted with one mail search. No form, nothing collected."""
+    href = (f"mailto:{WAITLIST_EMAIL}?subject={quote('Android waitlist')}"
+            f"&body={quote('Template: ' + t['title'])}")
+    return f'<p class="alt-platform">Use an Android or Windows tablet? <a href="{e(href)}">Join the waitlist.</a></p>' 
 
 WAITLIST_EMAIL = "dailyglassapp@gmail.com"
 
@@ -182,7 +190,7 @@ def template_page(t):
 
   {guide(t)}
   {waitlist(t)}
-  {cta_mini()}
+  {cta_mini(t)}
   {cta(t.get("in_app", True))}
 </main>
 <script src="{root}assets/templates.js"></script>"""
