@@ -14,6 +14,7 @@ assets/icons/<app>.png      256 px app icons (from each app's AppIcon.appiconset
 <app>/support/index.html    Support page        e.g. /sign/support/
 <app>/privacy/index.html    Privacy policy      e.g. /sign/privacy/
 sign/start/, routines/start/  Meta ad landing pages (own inline style, images in img/)
+last-flight/support/, privacy/   Rescue: The Last Flight (iPad game, own dark inline style). The game links to both: don't move them.
 *.html at the root          Redirects from the old github.io URLs. Do not delete.
 ```
 
